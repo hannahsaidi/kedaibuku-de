@@ -1,4 +1,3 @@
-data/
-.env
-kedaibuku_dbt/target/
-kedaibuku_dbt/logs/
+docker build -f Dockerfile.extract -t kedai-extract .
+docker run --rm -v "$PWD/data:/app/data" kedai-extract
+docker images kedai-extract
