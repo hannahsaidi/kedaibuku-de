@@ -37,7 +37,8 @@ services:
     environment:
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
       AIRFLOW__CORE__DEFAULT_TIMEZONE: Asia/Kuala_Lumpur
-      PG_HOST: postgres                # inside Docker, the database is found by its service name
+      PG_HOST: postgres 
+      PG_PORT: "5432"               # inside Docker, the database is found by its service name
     ports:
       - "8080:8080"
     volumes:
